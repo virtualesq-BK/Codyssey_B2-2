@@ -133,7 +133,7 @@ Data Store 업데이트
 ### 📷 이미지 삽입
 
 
-![전체 Make 워크플로우](Images/Make.png)
+![전체 Make 워크플로우](Make.png)
 
 
 ---
